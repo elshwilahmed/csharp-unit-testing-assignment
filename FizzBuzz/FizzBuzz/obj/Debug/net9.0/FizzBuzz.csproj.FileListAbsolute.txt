@@ -1,0 +1,11 @@
+C:\Assigment\FizzBuzz\FizzBuzz\bin\Debug\net9.0\FizzBuzz.deps.json
+C:\Assigment\FizzBuzz\FizzBuzz\bin\Debug\net9.0\FizzBuzz.dll
+C:\Assigment\FizzBuzz\FizzBuzz\bin\Debug\net9.0\FizzBuzz.pdb
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\FizzBuzz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\FizzBuzz.AssemblyInfoInputs.cache
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\FizzBuzz.AssemblyInfo.cs
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\FizzBuzz.csproj.CoreCompileInputs.cache
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\FizzBuzz.dll
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\refint\FizzBuzz.dll
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\FizzBuzz.pdb
+C:\Assigment\FizzBuzz\FizzBuzz\obj\Debug\net9.0\ref\FizzBuzz.dll
